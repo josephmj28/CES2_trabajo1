@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Estadísticas de Cursos</title>
+</head>
+<body>
+<h1>Estadísticas de Cursos por Profesor</h1>
+
+<ul>
+    <li><strong>Cantidad de profesores:</strong> <span th:text="${conteo}"></span></li>
+    <li><strong>Total de cursos:</strong> <span th:text="${sumatotal}"></span></li>
+    <li><strong>Promedio de cursos por profesor:</strong> <span th:text="${promedio}"></span></li>
+    <li><strong>Mínimo de cursos dictados:</strong> <span th:text="${min}"></span></li>
+    <li><strong>Máximo de cursos dictados:</strong> <span th:text="${max}"></span></li>
+</ul>
+
+
+</body>
+</html>

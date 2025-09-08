@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Petición 4</title>
+</head>
+<body>
+<h1>Consultas Profesores - Petición 4</h1>
+
+<p>¿Hay profesores sin cursos?
+    <span th:text="${sinCursos}"></span>
+</p>
+
+<p>¿Hay profesores con más de un curso?
+    <span th:text="${masDeUnCurso}"></span>
+</p>
+
+<p>¿Ningún profesor tiene 3 o más cursos?
+    <span th:text="${ningunoMasDeTres}"></span>
+</p>
+</body>
+</html>

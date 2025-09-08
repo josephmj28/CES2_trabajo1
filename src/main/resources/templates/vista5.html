@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Curso con mayor duración</title>
+</head>
+<body>
+<h1>Curso con mayor duración</h1>
+
+<div th:if="${cursoMasLargo != null}">
+    <p><strong>Nombre:</strong> <span th:text="${cursoMasLargo.nombre}"></span></p>
+    <p><strong>Duración:</strong> <span th:text="${cursoMasLargo.duracionHoras}"></span> horas</p>
+</div>
+
+<div th:if="${cursoMasLargo == null}">
+    <p>No hay cursos registrados.</p>
+</div>
+
+
+</body>
+</html>
